@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Bhagesh Thupakula 👋
 
-<!--
-**bhagesh-naidu/bhagesh-naidu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE undergrad at SRM University AP, interested in Artificial Intelligence and software development. I build web apps and interfaces with TypeScript, JavaScript, and modern frontend tools.
 
-Here are some ideas to get you started:
+## 🚀 Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Spacecraft Control Interface](https://github.com/bhagesh-naidu/Spacecraft-Control-Interface)** — One operating surface that makes spacecraft health, crew safety, navigation, and emergencies readable in seconds.
+- **[bhagesh-portfolio](https://github.com/bhagesh-naidu/bhagesh-portfolio)** — My personal portfolio website, built with TypeScript. [Live site](https://bhagesh-portfolio-eta.vercel.app)
+- **[projecthub](https://github.com/bhagesh-naidu/projecthub)** — A web app for organizing and showcasing projects.
+- **[motomate](https://github.com/bhagesh-naidu/motomate)** — Ride with passion: a TypeScript web app for motorcycle riders.
+- **[voting_system](https://github.com/bhagesh-naidu/voting_system)** — An online voting system built with TypeScript.
+- **[studentshelper](https://github.com/bhagesh-naidu/studentshelper)** — A helper web app for students, built with JavaScript.
+
+## 🛠️ Tech I work with
+
+TypeScript · JavaScript · HTML · CSS · Python · C
+
+## 📫 Reach me
+
+- Portfolio: https://bhagesh-portfolio-eta.vercel.app
+- GitHub: [@bhagesh-naidu](https://github.com/bhagesh-naidu)
