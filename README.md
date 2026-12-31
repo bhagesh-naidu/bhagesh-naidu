@@ -44,14 +44,14 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| 🛰️ **[Spacecraft Control Interface](https://github.com/bhagesh-naidu/Spacecraft-Control-Interface)** | One operating surface that makes spacecraft health, crew safety, navigation, and emergencies readable in seconds | JavaScript · CSS |
+| 🛰️ **[spacecraft-control-interface](https://github.com/bhagesh-naidu/spacecraft-control-interface)** | One operating surface that makes spacecraft health, crew safety, navigation, and emergencies readable in seconds | JavaScript · CSS |
 | 🌐 **[bhagesh-portfolio](https://github.com/bhagesh-naidu/bhagesh-portfolio)** | Personal portfolio showcasing projects, work, and contact info — [live site](https://bhagesh-portfolio.vercel.app) | React · TypeScript · Vite |
 | 🗂️ **[projecthub](https://github.com/bhagesh-naidu/projecthub)** | Full-stack web app for organizing projects | JavaScript |
 | 🏍️ **[motomate](https://github.com/bhagesh-naidu/motomate)** | Ride with passion — a web app for motorcycle riders | TypeScript · Firebase |
-| 🗳️ **[voting_system](https://github.com/bhagesh-naidu/voting_system)** | Online voting system | React · TypeScript · Vite |
-| 🎓 **[studentshelper](https://github.com/bhagesh-naidu/studentshelper)** | Student helper hackathon app with AI integration and animated learning topics | JavaScript |
-| 🧮 **[ccc-project](https://github.com/bhagesh-naidu/ccc-project)** | Smart Resource Allocation / luxury investment planner comparing Greedy and DP knapsack algorithms | Python · Flask |
-| 📚 **[DBMS](https://github.com/bhagesh-naidu/DBMS)** | University DBMS notes, SQL practice lab, and exam question bank | SQL · JavaScript |
+| 🗳️ **[voting-system](https://github.com/bhagesh-naidu/voting-system)** | Online voting system | React · TypeScript · Vite |
+| 🎓 **[student-helper](https://github.com/bhagesh-naidu/student-helper)** | Student helper hackathon app with AI integration and animated learning topics | JavaScript |
+| 🧮 **[smart-resource-allocation](https://github.com/bhagesh-naidu/smart-resource-allocation)** | Smart Resource Allocation / luxury investment planner comparing Greedy and DP knapsack algorithms | Python · Flask |
+| 📚 **[dbms-notes](https://github.com/bhagesh-naidu/dbms-notes)** | University DBMS notes, SQL practice lab, and exam question bank | SQL · JavaScript |
 
 ## 📊 GitHub stats
 
