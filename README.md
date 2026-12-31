@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Bhagesh%20Thupakula&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Undergrad%20%40%20SRM%20University%20AP%20%7C%20AI%20%26%20Software%20Development&descAlignY=58&descSize=17" alt="Bhagesh Thupakula banner" width="100%" />
+<img src="banner.svg" alt="Bhagesh Thupakula — CSE Undergrad at SRM University AP, AI and Software Development" width="100%" />
 
 <a href="https://bhagesh-portfolio.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF0&center=true&vCenter=true&width=720&lines=Building+web+apps+with+TypeScript+%26+React;Interested+in+AI+%26+software+development;Turning+ideas+into+clean%2C+usable+interfaces" alt="Typing introduction" /></a>
 
 <p>
   <a href="https://bhagesh-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-bhagesh--portfolio.vercel.app-0f2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/bhagesh-naidu?tab=repositories"><img src="https://img.shields.io/badge/GitHub-bhagesh--naidu-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/SRM%20University%20AP-CSE-2c5364?style=for-the-badge&logo=graduationcap&logoColor=white" alt="SRM University AP CSE" />
+  <img src="https://img.shields.io/badge/SRM%20University%20AP-CSE-2c5364?style=for-the-badge" alt="SRM University AP CSE" />
   <img src="https://komarev.com/ghpvc/?username=bhagesh-naidu&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -72,5 +72,3 @@
 <a href="https://github.com/bhagesh-naidu?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer banner" width="100%" />
